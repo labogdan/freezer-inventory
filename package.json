@@ -1,0 +1,19 @@
+{
+    "name": "freezer-inventory",
+    "version": "0.2.0",
+    "description": "A simple freezer inventory app",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "body-parser": "^1.20.3",
+        "express": "^4.21.2",
+        "sqlite3": "^5.1.7"
+    },
+    "engines": {
+        "node": "*"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}
